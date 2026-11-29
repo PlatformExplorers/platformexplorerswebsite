@@ -7,7 +7,7 @@ date: '2026-11-29'
 lastModified: '2026-11-29'
 description: Through 250 sponsored DataCamp Premium licences, Platform Explorers is supporting accessible technology learning with study groups, industry-led sessions and peer collaboration.
 excerpt: Discover how 250 sponsored DataCamp Premium licences and community support are opening doors to technology education and practical learning.
-category: Community Updates
+category: Community Impact
 tags:
 - Scholarships
 - Partnerships
