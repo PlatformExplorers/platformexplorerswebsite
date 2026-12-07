@@ -5,6 +5,7 @@
 .career-roundup .post-cover{max-width:920px;margin:0 auto 36px}
 .career-breadcrumb{display:flex;flex-wrap:wrap;gap:8px 12px;font-size:.875rem;line-height:1.8;margin-top:30px;color:var(--muted)}
 .career-breadcrumb a{text-decoration:underline;text-underline-offset:4px}
+.career-region-jump{display:none}
 .career-edition{display:grid;grid-template-columns:1fr 1fr 1.15fr;border-block:1px solid var(--line);margin:0 0 22px;padding:24px 0;gap:25px;font-size:1rem;line-height:1.7}
 .career-edition span{display:flex;flex-direction:column}
 .career-edition strong{font-size:1.5rem;color:var(--blue)}
@@ -66,3 +67,16 @@
 @media(prefers-reduced-motion:no-preference){html:has(.career-roundup){scroll-behavior:smooth}}
 @media(max-width:960px){.blog-article.career-roundup{width:calc(100% - 48px)}}
 @media(max-width:600px){.blog-article.career-roundup{width:calc(100% - 40px)}}
+@media(max-width:960px){
+  .career-region-jump{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;margin:0 0 24px;border:1px solid var(--blue);color:var(--blue);font-size:1rem;font-weight:600;line-height:1.5;text-decoration:none}
+  .career-layout{display:block}
+  .career-toc{position:sticky;top:0;z-index:15;max-height:none;overflow:visible;margin-bottom:26px;scroll-margin-top:12px;background:var(--paper)}
+  .career-toc details{padding:0;border-color:var(--blue);background:var(--paper);box-shadow:0 3px 8px #242c2910}
+  .career-toc summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:52px;padding:14px 18px;margin:0;list-style:none;background:var(--blue);color:#fff;font-size:1rem}
+  .career-toc summary::-webkit-details-marker{display:none}
+  .career-toc summary::after{content:'+';font-size:1.4rem;line-height:1}
+  .career-toc details[open] summary::after{content:'−'}
+  .career-toc nav{margin:0;padding:8px 18px 12px;max-height:min(55vh,420px);overflow:auto;overscroll-behavior:contain}
+  .career-toc a{min-height:44px;align-items:center}
+  .career-region h2,.career-community,.career-disclaimer{scroll-margin-top:84px}
+}

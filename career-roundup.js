@@ -6,6 +6,14 @@
   const setToc = () => { if (toc) toc.open = !compact.matches; };
   setToc();
   compact.addEventListener('change', setToc);
+  article.querySelector('.career-region-jump')?.addEventListener('click', () => {
+    if (toc) toc.open = true;
+  });
+  article.querySelectorAll('.career-toc a').forEach(link => {
+    link.addEventListener('click', () => {
+      if (compact.matches && toc) toc.open = false;
+    });
+  });
   const copy = article.querySelector('[data-copy-url]');
   copy?.addEventListener('click', async () => {
     const status = article.querySelector('.career-copy-status');

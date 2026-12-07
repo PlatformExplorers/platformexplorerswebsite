@@ -95,7 +95,7 @@ def render(post, intro, jobs, checked):
     for job in jobs:
         groups.setdefault(job['region'], []).append(job)
     nav = ''.join(f'<a href="#{region_id(name)}">{esc(name)} <span>{len(entries)}</span></a>' for name, entries in groups.items())
-    toc = f'<aside class="career-toc"><details open><summary>Browse by region</summary><nav aria-label="Career opportunities by region">{nav}<a href="#career-community">Stay connected</a><a href="#recruitment-disclaimer">Important information</a></nav></details></aside>'
+    toc = f'<aside class="career-toc" id="browse-regions"><details open><summary>Browse by region</summary><nav aria-label="Career opportunities by region">{nav}<a href="#career-community">Stay connected</a><a href="#recruitment-disclaimer">Important information</a></nav></details></aside>'
     sections = []
     number = 0
     for name, entries in groups.items():

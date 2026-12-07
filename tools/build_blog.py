@@ -203,7 +203,8 @@ def build(site=SITE):
             main = main.replace('class="blog-article wrap"', 'class="blog-article career-roundup wrap"')
             main = main.replace('<header class="article-heading">', '<nav class="career-breadcrumb" aria-label="Breadcrumb"><a href="/index.html">Home</a><span aria-hidden="true">/</span><a href="/blog.html">Blog</a><span aria-hidden="true">/</span><span aria-current="page">Career Opportunities</span></nav><header class="article-heading">')
             main = main.replace('<div class="article-byline">', '<div class="article-byline"><span>'+str(post['readingMinutes'])+' min read</span>')
-            meta += '<link rel="stylesheet" href="/career-roundup.css?v=20261207-wide"><script src="/career-roundup.js?v=20261207" defer></script>'
+            main = main.replace('<p class="article-description">', '<a class="career-region-jump" href="#browse-regions">Browse jobs by region</a><p class="article-description">')
+            meta += '<link rel="stylesheet" href="/career-roundup.css?v=20261207-mobile-nav"><script src="/career-roundup.js?v=20261207-mobile-nav" defer></script>'
         write_changed(site / url.lstrip('/') / 'index.html', page(post['seoTitle'], post['seoDescription'], url, main, meta, post.get('ogTitle'), post.get('ogDescription')))
         featured = '<span class="featured-label">Featured</span>' if post['featured'] else ''
         thumb = f'<img src="{esc(post["image"])}" alt="{esc(post["imageAlt"])}" loading="lazy">' if post.get('image') else ''
