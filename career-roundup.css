@@ -2,6 +2,7 @@
 .career-roundup .article-heading{max-width:1050px}
 .career-roundup .article-heading h1{font-size:clamp(2rem,4vw,3.3rem);line-height:1.16;text-wrap:balance}
 .career-roundup .article-description{max-width:850px}
+@media(min-width:961px){.career-roundup .article-heading{margin-inline:auto;text-align:center}.career-roundup .article-byline{justify-content:center}.career-roundup .article-description{margin-inline:auto}}
 .career-roundup .post-cover{max-width:920px;margin:0 auto 36px}
 .career-breadcrumb{display:flex;flex-wrap:wrap;gap:8px 12px;font-size:.875rem;line-height:1.8;margin-top:30px;color:var(--muted)}
 .career-breadcrumb a{text-decoration:underline;text-underline-offset:4px}
