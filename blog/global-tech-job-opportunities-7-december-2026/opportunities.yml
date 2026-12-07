@@ -1,0 +1,577 @@
+checkedOn: '2026-12-07'
+opportunities:
+- id: 1
+  company: Savannah Informatics
+  title: Junior Product Designer
+  region: Africa
+  level: Junior
+  details:
+    Location: Nairobi, Kenya
+    Experience: Junior level; design internship experience accepted
+    Employment type: Full-time
+    Salary: KES 80,000–100,000 gross (pay period not confirmed)
+    Skills: Figma, UX/UI design, prototyping and user research
+    Application deadline: Not disclosed
+  url: https://www.savannahinformatics.com/careers/openroles/juniorproductdesigner
+  sourceType: Employer recruitment page
+- id: 2
+  company: Absa Bank
+  title: DevOps Engineer
+  region: Africa
+  level: See experience requirements
+  details:
+    Location: Accra, Ghana
+    Experience: Experienced professional
+    Employment type: Full-time, hybrid
+    Salary: Not disclosed
+    Skills: Linux, cloud infrastructure, CI/CD, containerisation and automation
+    Application deadline: 9 December 2026
+  url: https://absa.wd3.myworkdayjobs.com/en-US/ABSAcareersite/job/Accra/DevOps-Engineer_R-15990985
+  sourceType: Employer recruitment page
+- id: 3
+  company: Absa Bank
+  title: Technical Project Manager
+  region: Africa
+  level: Management
+  details:
+    Location: Sandton, South Africa
+    Experience: 7+ years
+    Employment type: Full-time, hybrid
+    Salary: Not disclosed
+    Skills: Agile, project management, data governance, AI and stakeholder management
+    Application deadline: 9 December 2026
+  url: https://absa.wd3.myworkdayjobs.com/en-GB/absacareersite/job/Sandton/Technical-Project-Manager_R-15993166-1
+  sourceType: Employer recruitment page
+- id: 4
+  company: International Organization for Migration (IOM)
+  title: ICT Operations & Asset Management Intern
+  region: Africa
+  level: Internship
+  details:
+    Location: Lagos, Nigeria
+    Experience: 1–2 years of practical IT experience
+    Employment type: Three-month internship
+    Salary: Monthly stipend, subject to eligibility
+    Skills: IT support, networking, Microsoft 365 and systems administration
+    Application deadline: 15 December 2026
+  url: https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24065
+  sourceType: Employer recruitment page
+- id: 5
+  company: Visa
+  title: Consulting & Analytics Internship
+  region: Africa
+  level: Internship
+  details:
+    Location: Johannesburg, South Africa
+    Experience: Bachelor's or master's students graduating in December 2027
+    Employment type: Full-time, hybrid internship
+    Salary: Not disclosed
+    Skills: Data analytics, consulting, Excel and financial analysis
+    Application deadline: 18 December 2026
+  url: https://visa.wd5.myworkdayjobs.com/en-US/Visa_Early_Careers/job/Intern_REF086800W-1
+  sourceType: Employer recruitment page
+- id: 6
+  company: Old Mutual
+  title: Junior Data Analyst
+  region: Africa
+  level: Junior
+  details:
+    Location: Cape Town, South Africa
+    Experience: 1–2 years
+    Employment type: Full-time
+    Salary: Not disclosed
+    Skills: SQL, Power BI, data modelling and reporting
+    Application deadline: 9–10 December 2026 (confirm with employer)
+  url: https://opencall.co.za/jobs/264590-junior-data-analyst
+  sourceType: Third-party vacancy listing
+- id: 7
+  company: Management Sciences for Health
+  title: Project Manager
+  region: Africa
+  level: Management
+  details:
+    Location: Abuja, Nigeria
+    Experience: Experienced management professional
+    Employment type: Full-time, on-site
+    Salary: Not disclosed
+    Skills: Project management, monitoring and evaluation, reporting, data quality and stakeholder management
+    Application deadline: 9 December 2026
+  url: https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Project-Manager_R5333
+  sourceType: Employer recruitment page
+- id: 8
+  company: One Acre Fund
+  title: Global Learning and Development Intern
+  region: Africa
+  level: Internship
+  details:
+    Location: Nairobi, Kenya or Kigali, Rwanda
+    Experience: 1–2 years
+    Employment type: Paid internship
+    Salary: Stipend provided; amount not disclosed
+    Skills: Training facilitation, programme coordination, Excel, Google Sheets and data analysis
+    Eligibility: Citizens or permanent residents of Kenya or Rwanda
+    Application deadline: 1 March 2027 (rolling applications)
+  url: https://oneacrefund.org/vacancies/global-learning-and-development-intern
+  sourceType: Employer recruitment page
+- id: 9
+  company: Sucafina
+  title: Junior SAP Application Analyst – FI-CO (S/4HANA)
+  region: Africa
+  level: Junior
+  details:
+    Location: Nairobi, Kenya
+    Experience: 1–3 years
+    Employment type: Full-time, hybrid or on-site
+    Salary: Not disclosed
+    Skills: SAP S/4HANA, business analysis, financial systems, application support and software testing
+    Application deadline: Confirm with recruiter
+  url: https://jobs.smartrecruiters.com/JobsForHumanity/744000161097040
+  sourceType: Recruitment partner
+- id: 10
+  company: TD Securities
+  title: 'Technology Graduate Programme: AI-Native Data Platform Engineering'
+  region: Europe
+  level: Graduate
+  details:
+    Location: Dublin, Ireland
+    Experience: 2026 and 2027 graduates
+    Employment type: Full-time, 12-month graduate programme
+    Salary: €50,000 annually
+    Skills: Python, SQL, Java, AI, Azure and data engineering
+    Eligibility: Unrestricted right to work in Ireland throughout the programme
+    Application deadline: 13 December 2026
+  url: https://td.wd3.myworkdayjobs.com/en-US/td_bank_careers/job/Dublin-Ireland/XMLNAME-2027-Technology-Graduate-Programme---AI-Native-Data-Platform-Engineering_R_1513789
+  sourceType: Employer recruitment page
+- id: 11
+  company: Sony
+  title: Data Engineer, Quality & Governance
+  region: Europe
+  level: See experience requirements
+  details:
+    Location: Budapest, Hungary
+    Experience: 3+ years
+    Employment type: Full-time
+    Salary: Not disclosed
+    Skills: Python, SQL, ETL, data governance, data architecture and cloud computing
+    Application deadline: 31 December 2026
+  url: https://sonyglobal.wd1.myworkdayjobs.com/en-US/Sony_Europe_Careers/job/Budapest/Data-Engineer---Quality---Governance_JR-119954
+  sourceType: Employer recruitment page
+- id: 12
+  company: Planet
+  title: Senior Data Engineer
+  region: Europe
+  level: Senior
+  details:
+    Location: Galway, Ireland; Porto, Portugal; or Warsaw, Poland
+    Experience: Senior level
+    Employment type: Full-time, hybrid, fixed-term contract
+    Salary: Not disclosed
+    Skills: Snowflake, dbt, SQL, Fivetran, data modelling and cloud platforms
+    Application deadline: 31 December 2026
+  url: https://planet.wd3.myworkdayjobs.com/en-US/Planet/job/Senior-Data-Engineer_JR12380
+  sourceType: Employer recruitment page
+- id: 13
+  company: Energean
+  title: AI & Data Engineer
+  region: Europe
+  level: See experience requirements
+  details:
+    Location: Athens, Greece
+    Experience: 1–4 years
+    Salary: Competitive, amount not disclosed
+    Skills: Python, SQL, Power BI, Azure AI, Power Platform and automation
+    Benefits: Medical insurance, pension and life insurance
+    Application deadline: Not disclosed
+  url: https://careers.energean.com/job/Athens-AI-%26-Data-Engineer/1350749855/
+  sourceType: Employer recruitment page
+- id: 14
+  company: Allseas
+  title: Senior Data Engineer
+  region: Europe
+  level: Senior
+  details:
+    Location: Delft, Netherlands
+    Experience: Senior level
+    Salary: Competitive, amount not disclosed
+    Skills: Python, SQL, Spark, Azure, Databricks and data governance
+    Benefits: Performance bonuses, pension and 30 days of annual leave
+    Application deadline: Not disclosed
+  url: https://careers.allseas.com/job/DELFT-Senior-Data-Engineer-ZH-2612-PA/1165749355/
+  sourceType: Employer recruitment page
+- id: 15
+  company: Trimble
+  title: Junior Data Analyst (Commissions Analyst)
+  region: Europe
+  level: Junior
+  details:
+    Location: Poland
+    Experience: Junior level
+    Employment type: Full-time
+    Salary: Not disclosed
+    Skills: Excel, Google Sheets, data analysis, financial reporting and sales analytics
+    Application deadline: 25 December 2026
+  url: https://trimblecareers.trimble.com/junior-data-analyst-commissions-analyst/job/R56345
+  sourceType: Employer recruitment page
+- id: 16
+  company: Accenture
+  title: Data & AI Graduate Programme 2027
+  region: Europe
+  level: Graduate
+  details:
+    Location: Lisbon, Portugal
+    Experience: Graduate level; relevant master's degree required
+    Employment type: Full-time
+    Salary: Not disclosed
+    Skills: Data analytics, artificial intelligence, business analysis and consulting
+    Language requirements: English and Portuguese
+    Application deadline: Not disclosed
+  url: https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Lisbon/Data---AI-Graduate-Programme--27_R00369211
+  sourceType: Employer recruitment page
+- id: 17
+  company: Shell
+  title: Information & Digital Technology Graduate Programme 2027
+  region: Europe
+  level: Graduate
+  details:
+    Location: London, United Kingdom
+    Experience: Graduate level
+    Employment type: Full-time
+    Salary: Not disclosed
+    Skills: Digital technology, artificial intelligence and software engineering
+    Start date: September 2027
+    Application deadline: 15 December 2026
+  url: https://shell.wd3.myworkdayjobs.com/en-GB/shellcareers/job/London---Shell-Centre/Information---Digital-Technology--IDT----Shell-Graduate-Programme-2027---United-Kingdom_R210016
+  sourceType: Employer recruitment page
+- id: 18
+  company: Amentum
+  title: Graduate Digital, Data & Cyber Engineer
+  region: Europe
+  level: Graduate
+  details:
+    Location: Glasgow, Scotland, United Kingdom
+    Experience: Recent graduates entering their first professional role
+    Employment type: Full-time, hybrid
+    Salary: Competitive, amount not disclosed
+    Skills: Cybersecurity, data science, business analysis, software engineering and digital transformation
+    Eligibility: Permanent UK work authorisation and eligibility for security clearance
+    Application deadline: 15 December 2026
+  url: https://www.amentumcareers.com/jobs/graduate-digital-data-cyber-engineer-glasgow-scotland-united-kingdom
+  sourceType: Employer recruitment page
+- id: 19
+  company: CERN
+  title: openlab Summer Student Programme 2027
+  region: Europe
+  level: Internship
+  details:
+    Location: Geneva, Switzerland
+    Experience: Eligible bachelor's and master's students
+    Employment type: Summer student programme
+    Allowance: CHF 94 per day, subject to confirmation
+    Skills: Computer science, computing, software development and technology research
+    Additional benefits: Travel assistance, subject to eligibility
+    Application deadline: 21 January 2027
+  url: https://careers.cern/jobs/cern-openlab-summer-student-programme-2027/
+  sourceType: Employer recruitment page
+- id: 20
+  company: CERN
+  title: Short-Term Internship 2027 – Data Science, AI & Analytics
+  region: Europe
+  level: Internship
+  details:
+    Location: Geneva, Switzerland
+    Experience: University students
+    Employment type: Internship
+    Duration: 1–6 months
+    Salary: Not confirmed
+    Skills: Computing, data science, artificial intelligence and analytics
+    Application deadline: Previously listed as 1 November 2027; confirm on the vacancy page
+  url: https://careers.cern/jobs/short-term-internship-2027-data-science-ai-analytics/
+  sourceType: Employer recruitment page
+- id: 21
+  company: Owens & Minor
+  title: Junior SOC Analyst
+  region: Asia
+  level: Junior
+  details:
+    Location: India
+    Experience: 0–1 year; fresh graduates welcome
+    Employment type: Full-time, primarily remote, shift-based
+    Salary: Not disclosed
+    Skills: Cybersecurity, networking, Windows, Linux and security monitoring
+    Application deadline: 24 December 2026
+  url: https://owensminor.wd1.myworkdayjobs.com/en-US/omcareers/job/3609-OM-Halyard-India/Junior-SOC-Analyst-2_REQ_26_34034
+  sourceType: Employer recruitment page
+- id: 22
+  company: Alcon
+  title: Security Engineer
+  region: Asia
+  level: See experience requirements
+  details:
+    Location: Bengaluru, India
+    Experience: 5–7 years
+    Employment type: Full-time
+    Salary: Not disclosed
+    Skills: AWS security, incident response, AI security, SIEM, EDR and threat management
+    Additional benefit: Relocation assistance
+    Application deadline: 11 December 2026
+  url: https://alcon.wd5.myworkdayjobs.com/en-US/careers_alcon/job/Bangalore-India/Security-Engineer---AWS-Security-Incident-Response--Cloud-Security--AI-Security--EDR---SIEM_R-2026-48840
+  sourceType: Employer recruitment page
+- id: 23
+  company: Labcorp
+  title: Associate Data Analyst Intern
+  region: Asia
+  level: Internship
+  details:
+    Location: Bengaluru, India
+    Experience: Current computer science undergraduate students
+    Employment type: Full-time, six-month paid internship
+    Salary: Amount not disclosed
+    Skills: Python, SQL, ETL, data analytics and cloud computing
+    Application deadline: 11 December 2026
+  url: https://labcorp.wd1.myworkdayjobs.com/External/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244
+  sourceType: Employer recruitment page
+- id: 24
+  company: Shell
+  title: IT Operations Engineer, Data
+  region: Asia
+  level: See experience requirements
+  details:
+    Location: Singapore
+    Experience: Experienced professional
+    Employment type: Full-time, permanent
+    Salary: Not disclosed
+    Skills: Python, SQL, PySpark, Azure, Databricks, DevSecOps and site reliability engineering
+    Application deadline: Not disclosed
+  url: https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/IT-Operations-Engineer_R214068
+  sourceType: Employer recruitment page
+- id: 25
+  company: Visa
+  title: Associate Cybersecurity Engineer
+  region: Asia
+  level: Junior
+  details:
+    Location: Singapore
+    Experience: 2+ years preferred
+    Employment type: Full-time
+    Salary: Not disclosed
+    Skills: Network security, incident management, troubleshooting, cloud technologies and security operations
+    Application deadline: Not disclosed
+  url: https://visa.wd5.myworkdayjobs.com/Visa/job/SG---Singapore/Associate-Cybersecurity-Engineer_REF088351W-1
+  sourceType: Employer recruitment page
+- id: 26
+  company: Kyndryl
+  title: Cloud Engineer, Microsoft Azure
+  region: Asia
+  level: See experience requirements
+  details:
+    Location: Singapore
+    Experience: 5+ years in ICT infrastructure, including 3+ years of Azure experience
+    Employment type: Full-time, on-site
+    Salary: Not disclosed
+    Skills: Microsoft Azure, cloud migration, infrastructure automation, CI/CD and cloud security
+    Application deadline: 31 December 2026
+  url: https://kyndryl.wd5.myworkdayjobs.com/KyndrylProfessionalCareers/job/Singapore-South-West-Singapore/Cloud-Engineer---Microsoft-Azure_R-70756
+  sourceType: Employer recruitment page
+- id: 27
+  company: Rockwell Automation
+  title: Firmware Security Engineer
+  region: Asia
+  level: See experience requirements
+  details:
+    Location: Singapore
+    Experience: Fresh graduates; no prior full-time experience required
+    Employment type: Full-time, hybrid
+    Salary: Not disclosed
+    Skills: Cybersecurity, embedded systems, C/C++, Python and secure software development
+    Application deadline: 18 December 2026
+  url: https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Firmware-Security-Engineer---Fresh-Graduate_R26-9120-1
+  sourceType: Employer recruitment page
+- id: 28
+  company: Egis Group
+  title: Junior Air Traffic Management Analyst
+  region: Asia
+  level: Junior
+  details:
+    Location: Manila, Philippines
+    Experience: 0–5 years; fresh graduates eligible
+    Employment type: Permanent, full-time
+    Salary: Not disclosed
+    Skills: Technical analysis, project coordination, engineering, Python, Power BI and automation
+    Application deadline: Not disclosed
+  url: https://jobs.smartrecruiters.com/egisgroup/744000164670589
+  sourceType: Employer recruitment page
+- id: 29
+  company: Medtronic
+  title: Associate AI-Powered Data Analyst
+  region: Middle East
+  level: Junior
+  details:
+    Location: Dubai, United Arab Emirates
+    Experience: Early career; relevant academic or practical experience
+    Employment type: Full-time, six-month temporary position
+    Salary: Competitive, amount not disclosed
+    Skills: Artificial intelligence, Power BI, Microsoft Copilot, Power Automate and business analytics
+    Application deadline: 11 December 2026
+  url: https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Dubai-Dubai-United-Arab-Emirates/Associate-AI-Powered-Data-Analyst--Temporary-_R82788-1
+  sourceType: Employer recruitment page
+- id: 31
+  company: Palantir Technologies
+  title: Forward Deployed Software Engineer, New Grad
+  region: North America
+  level: Graduate
+  details:
+    Location: New York, United States
+    Experience: December 2026 or spring 2027 graduates
+    Employment type: Full-time, hybrid
+    Salary: USD 135,000–145,000 annually
+    Skills: Python, Java, C++, JavaScript, TypeScript, AI and software engineering
+    Additional requirement: Willingness to travel
+    Application deadline: Not disclosed
+  url: https://jobs.lever.co/palantir/2e6b0ac8-83e9-4be5-a3aa-cf319f751728
+  sourceType: Employer recruitment page
+- id: 32
+  company: USAFacts
+  title: Graduate Research & Data Analyst Intern
+  region: North America
+  level: Internship
+  details:
+    Location: Bellevue, Washington, United States
+    Experience: Master's degree students with relevant analytical experience
+    Employment type: Full-time, hybrid internship
+    Salary: USD 33 per hour
+    Skills: Python, SQL, Excel, R, data visualisation and research
+    Additional benefits: Housing and travel support for eligible interns
+    Application deadline: Not disclosed
+  url: https://job-boards.greenhouse.io/usafacts/jobs/4532708009
+  sourceType: Employer recruitment page
+- id: 33
+  company: TerraPower
+  title: Operations Technical Data Intern
+  region: North America
+  level: Internship
+  details:
+    Location: Everett, Washington, United States
+    Experience: Student / internship level
+    Duration: 12–15 weeks
+    Salary: 'Undergraduate: USD 23.15–30.30 per hour Graduate: USD 41.32–44.53 per hour PhD: USD 44.86–52.85 per hour'
+    Skills: Data analysis, automation and technical operations
+    Application deadline: Not disclosed
+  url: https://job-boards.greenhouse.io/terrapowerllc/jobs/4535630009
+  sourceType: Employer recruitment page
+- id: 34
+  company: Labcorp
+  title: Real World Data Strategy Intern
+  region: North America
+  level: Internship
+  details:
+    Location: Remote, United States only
+    Experience: Current undergraduate students
+    Employment type: Full-time, 12-week paid internship
+    Salary: USD 30–33 per hour
+    Skills: Data science, data analytics, health informatics and research
+    Visa sponsorship: Not available
+    Application deadline: 11 December 2026
+  url: https://labcorp.wd1.myworkdayjobs.com/external/job/USA---NC---Durham---10-Moore-Drive/Intern---Real-World-Data-Strategy_2641038
+  sourceType: Employer recruitment page
+- id: 35
+  company: KLA
+  title: Software Application Engineer Intern
+  region: North America
+  level: Internship
+  details:
+    Location: Austin, Texas or Milpitas, California, United States
+    Experience: Master's students or PhD candidates
+    Employment type: Full-time internship
+    Salary: USD 22.10–42.50 per hour, depending on location and qualifications
+    Skills: Machine learning, deep learning, Python, TensorFlow, PyTorch and software engineering
+    Application deadline: 10 December 2026
+  url: https://kla.wd1.myworkdayjobs.com/Search/job/Austin-TX/Software-Application-Engineer-Intern_2643260-1
+  sourceType: Employer recruitment page
+- id: 36
+  company: Mastercard
+  title: Customer and Product Delivery Intern 2027
+  region: North America
+  level: Internship
+  details:
+    Location: Mexico City, Mexico
+    Experience: Undergraduate students graduating in December 2027
+    Employment type: One-year internship
+    Salary: Not disclosed
+    Skills: Product delivery, project management, business analytics, Excel and Power BI
+    Application deadline: 12 December 2026
+  url: https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Mexico-City-Mexico/Customer-and-Product-Delivery-Intern--2027---Mexico-City--Mexico_R-285014
+  sourceType: Employer recruitment page
+- id: 37
+  company: Bosch
+  title: Junior SAP S/4HANA Analyst
+  region: South America
+  level: Junior
+  details:
+    Location: Campinas, Brazil
+    Experience: At least one year of SAP development or technical consulting experience
+    Employment type: Full-time, hybrid
+    Salary: Not disclosed
+    Skills: SAP S/4HANA, business analysis, systems integration and software testing
+    Application deadline: External application deadline not confirmed; check vacancy availability
+  url: https://jobs.smartrecruiters.com/BoschGroup/744000163685039
+  sourceType: Employer recruitment page
+- id: 38
+  company: SAS
+  title: CareerStart 2027 Technical Internship
+  region: Australia
+  level: Internship
+  details:
+    Location: Sydney, Australia
+    Experience: Current university students or recent graduates within one year of graduation
+    Employment type: Full-time, hybrid, six-month internship
+    Salary: AUD 6,000 per month
+    Skills: Data analytics, customer success, Python, R, SQL and SAS
+    Start date: April 2027
+    Application deadline: Rolling applications and interviews from December 2026
+  url: https://global-sas.icims.com/jobs/43433/careerstart%40sas-2027---technical-intern/job
+  sourceType: Employer recruitment page
+- id: 39
+  company: KBR
+  title: Graduate / Junior GIS Analyst
+  region: Australia
+  level: Graduate
+  details:
+    Location: Sydney or Newcastle, Australia
+    Experience: 0–2 years
+    Employment type: Full-time
+    Salary: Not disclosed
+    Skills: Spatial data analysis, Python, ArcGIS, QGIS, data visualisation and automation
+    Application deadline: 7 December 2026 — applications may already have closed
+  url: https://kbr.wd5.myworkdayjobs.com/KBR_Careers/job/Sydney-New-South-Wales-Australia/Graduate---Junior-GIS-Analyst_R2131649-1
+  sourceType: Employer recruitment page
+- id: 40
+  company: Canonical
+  title: Graduate Software Engineer, Open Source and Linux
+  region: Global Remote Opportunities
+  level: Graduate
+  details:
+    Location: Remote, worldwide
+    Experience: 2026 and 2027 graduates
+    Employment type: Full-time
+    Salary: Location-dependent, amount not disclosed
+    Skills: Python, Go, Rust, JavaScript, C/C++, Linux and cloud technologies
+    Additional benefit: USD 2,000 annual learning and development budget
+    Application deadline: Not disclosed
+  url: https://canonical.com/careers/8379825
+  sourceType: Employer recruitment page
+- id: 41
+  company: DOWA
+  title: Winter 2026/2027 Virtual Internship Programme
+  region: Global Remote Opportunities
+  level: Internship
+  details:
+    Location: Remote, worldwide
+    Experience: Undergraduate and postgraduate students of African descent and allies studying abroad
+    Employment type: Virtual internship
+    Duration: 4–6 weeks
+    Salary: Not disclosed
+    Fields: Technology, business, policy and sustainable development
+    Start date: 18 January 2027
+    Application deadline: 8 December 2026, subject to confirmation due to conflicting published dates
+  url: https://www.dowafrica.org/internships/apply-now
+  sourceType: Employer recruitment page

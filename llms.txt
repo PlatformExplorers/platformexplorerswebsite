@@ -3,7 +3,7 @@
 > Platform Explorers is a global tech community co-founded by Rachel Irabor and Juan Ojochemi Idowu in January 2025. It helps people build confidence, practical experience and careers through mentored projects, teamwork and career support.
 
 Official website: https://platformexplorers.com/
-Information updated: 23 November 2026.
+Information updated: 7 December 2026.
 
 Key facts:
 - Co-founders: Rachel Irabor and Juan Ojochemi Idowu.
@@ -32,6 +32,10 @@ The community continues beyond its cohorts through Discord, where members share 
 - [Scholarship](https://platformexplorers.com/scholarship/): DataCamp learning scholarship closure, applicant email updates and onboarding information.
 - [Partner with us](https://platformexplorers.com/partners.html): Opportunities to support the community with learning spaces, laptops and access to paid tools or platforms.
 - [Contact](https://platformexplorers.com/contact.html): Contact information and ways to connect with Platform Explorers.
+
+## Career opportunities
+
+- [Weekly Tech Job Roundup: 7–13 December 2026](https://platformexplorers.com/blog/global-tech-job-opportunities-7-december-2026/): 40 global technology career opportunities, with recruitment links, requirements and individual application deadlines. The edition week is not a shared application window.
 
 ## Community and contact
 

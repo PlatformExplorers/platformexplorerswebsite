@@ -9,10 +9,15 @@ from pathlib import Path
 from string import Template
 from urllib.parse import urlsplit
 import xml.etree.ElementTree as ET
+import importlib.util
 
 import bleach
 import markdown
 import yaml
+
+_career_spec = importlib.util.spec_from_file_location('career_roundup', Path(__file__).with_name('career_roundup.py'))
+career = importlib.util.module_from_spec(_career_spec)
+_career_spec.loader.exec_module(career)
 
 SITE = Path(__file__).resolve().parents[1]
 DOMAIN = 'https://platformexplorers.com'
@@ -136,6 +141,13 @@ def read_post(path, site):
     ImageCheck().feed(rendered)
     for original, replacement in image_replacements.items():
         rendered = rendered.replace(original, replacement)
+    if data.get('layout') == 'career-roundup':
+        if article_dir is None or data.get('opportunities') != 'opportunities.yml':
+            raise ValueError('Career roundups use blog/<slug>/opportunities.yml')
+        jobs, checked = career.load_opportunities(article_dir / 'opportunities.yml', UniqueLoader)
+        rendered = career.render(data, rendered, jobs, checked)
+    words = re.findall(r'\b[\w\u2019-]+\b', html.unescape(re.sub(r'<[^>]+>', ' ', rendered)))
+    data['readingMinutes'] = max(1, (len(words) + 219) // 220)
     data.update(body=rendered, profile=author)
     return data
 
@@ -166,8 +178,8 @@ def build(site=SITE):
     shell = Template((source / 'templates/page.html').read_text(encoding='utf-8'))
     article = Template((source / 'templates/article.html').read_text(encoding='utf-8'))
 
-    def page(title, description, path, main, article_meta=''):
-        return shell.substitute(title=esc(title), description=esc(description), url=DOMAIN+path, main=main, article_meta=article_meta)
+    def page(title, description, path, main, article_meta='', og_title=None, og_description=None):
+        return shell.substitute(title=esc(title), description=esc(description), og_title=esc(og_title or title), og_description=esc(og_description or description), url=DOMAIN+path, main=main, article_meta=article_meta)
 
     cards = []
     for post in posts:
@@ -179,12 +191,20 @@ def build(site=SITE):
         published = post['date'].strftime('%d %B %Y').lstrip('0')
         modified = f'<span>Updated {post["lastModified"].strftime("%d %B %Y").lstrip("0")}</span>' if post['lastModified'] != post['date'] else ''
         main = article.substitute(title=esc(post['title']), category=esc(post['category']), author=esc(post['author']), date=post['date'].isoformat(), published=published, modified=modified, description=esc(post['description']), image=image, body=post['body'], tags=''.join(f'<span>{esc(tag)}</span>' for tag in post['tags']), portrait=portrait, bio=esc(profile['bio']), website=website)
-        schema = {'@context':'https://schema.org', '@type':'BlogPosting', 'headline':post['title'], 'description':post['seoDescription'], 'datePublished':str(post['date']), 'dateModified':str(post['lastModified']), 'author':{'@type':'Person','name':post['author']}, 'url':DOMAIN+url}
+        schema = {'@context':'https://schema.org', '@type':'BlogPosting', 'headline':post['title'], 'description':post['seoDescription'], 'datePublished':str(post['date']), 'dateModified':str(post['lastModified']), 'author':{'@type':'Organization' if post['authorId']=='platform-explorers-team' else 'Person','name':post['author']}, 'publisher':{'@type':'Organization','name':'Platform Explorers','url':DOMAIN+'/', 'logo':{'@type':'ImageObject','url':DOMAIN+'/assets/logo.jpg'}}, 'mainEntityOfPage':{'@type':'WebPage','@id':DOMAIN+url}, 'inLanguage':'en', 'url':DOMAIN+url}
         if post.get('image'):
             schema['image'] = DOMAIN + post['image']
         meta = (f'<meta property="og:image" content="{DOMAIN}{esc(post["image"])}"><meta property="og:image:alt" content="{esc(post["imageAlt"])}">' if post.get('image') else '')
         meta += '<meta property="og:type" content="article"><script type="application/ld+json">'+json.dumps(schema).replace('<','\\u003c')+'</script>'
-        write_changed(site / url.lstrip('/') / 'index.html', page(post['seoTitle'], post['seoDescription'], url, main, meta))
+        meta += '<meta name="robots" content="index, follow"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="'+esc(post.get('ogTitle',post['title']))+'"><meta name="twitter:description" content="'+esc(post.get('ogDescription',post['seoDescription']))+'">'
+        if post.get('image'):
+            meta += '<meta name="twitter:image" content="'+DOMAIN+esc(post['image'])+'"><meta name="twitter:image:alt" content="'+esc(post['imageAlt'])+'">'
+        if post.get('layout') == 'career-roundup':
+            main = main.replace('class="blog-article wrap"', 'class="blog-article career-roundup wrap"')
+            main = main.replace('<header class="article-heading">', '<nav class="career-breadcrumb" aria-label="Breadcrumb"><a href="/index.html">Home</a><span aria-hidden="true">/</span><a href="/blog.html">Blog</a><span aria-hidden="true">/</span><span aria-current="page">Career Opportunities</span></nav><header class="article-heading">')
+            main = main.replace('<div class="article-byline">', '<div class="article-byline"><span>'+str(post['readingMinutes'])+' min read</span>')
+            meta += '<link rel="stylesheet" href="/career-roundup.css?v=20261207-wide"><script src="/career-roundup.js?v=20261207" defer></script>'
+        write_changed(site / url.lstrip('/') / 'index.html', page(post['seoTitle'], post['seoDescription'], url, main, meta, post.get('ogTitle'), post.get('ogDescription')))
         featured = '<span class="featured-label">Featured</span>' if post['featured'] else ''
         thumb = f'<img src="{esc(post["image"])}" alt="{esc(post["imageAlt"])}" loading="lazy">' if post.get('image') else ''
         cards.append(f'<article class="blog-card">{thumb}<div><p class="post-meta">{esc(post["category"])} {featured}</p><h2><a href="{url}">{esc(post["title"])}</a></h2><p>{esc(post["excerpt"])}</p><p class="post-meta">Written by {esc(post["author"])} · <time datetime="{post["date"]}">{published}</time></p></div></article>')
